@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>NeptuneEvo</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>net10.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <NoWarn>$(NoWarn);CS8632</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="NeptuneEvo.Events.Data.pvp_weapon_damage.json" />
+    <None Remove="NeptuneEvo.VzhZone.json" />
+    <None Remove="NeptuneEvo.AnimationNames.json" />
+    <None Remove="NeptuneEvo.DeathScreenCatalog.json" />
+    <None Remove="NeptuneEvo.CustomEvents.Generated.events.schema.json" />
+    <None Remove="NeptuneEvo.ClothingAttachments.json" />
+    <None Remove="NeptuneEvo.WeaponModules.json" />
+    <None Remove="NeptuneEvo.FractionProgress.json" />
+    <None Remove="NeptuneEvo.Halloween.json" />
+    <None Remove="NeptuneEvo.HalloweenDelivery.json" />
+    <None Remove="NeptuneEvo.HalloweenCity.json" />
+    <None Remove="NeptuneEvo.HalloweenPhoto.json" />
+    <None Remove="NeptuneEvo.HalloweenMonument.json" />
+    <None Remove="NeptuneEvo.HalloweenGraffiti.json" />
+    <None Remove="NeptuneEvo.HalloweenEscape.json" />
+    <None Remove="NeptuneEvo.HalloweenRifts.json" />
+    <None Remove="NeptuneEvo.HalloweenArena.json" />
+    <EmbeddedResource Include="NeptuneEvo.Events.Data.pvp_weapon_damage.json" LogicalName="NeptuneEvo.Events.Data.pvp_weapon_damage.json" />
+    <EmbeddedResource Include="NeptuneEvo.VzhZone.json" LogicalName="NeptuneEvo.VzhZone.json" />
+    <EmbeddedResource Include="NeptuneEvo.AnimationNames.json" LogicalName="NeptuneEvo.AnimationNames.json" />
+    <EmbeddedResource Include="NeptuneEvo.DeathScreenCatalog.json" LogicalName="NeptuneEvo.DeathScreenCatalog.json" />
+    <EmbeddedResource Include="NeptuneEvo.CustomEvents.Generated.events.schema.json" LogicalName="NeptuneEvo.CustomEvents.Generated.events.schema.json" />
+    <EmbeddedResource Include="NeptuneEvo.ClothingAttachments.json" LogicalName="NeptuneEvo.ClothingAttachments.json" />
+    <EmbeddedResource Include="NeptuneEvo.WeaponModules.json" LogicalName="NeptuneEvo.WeaponModules.json" />
+    <EmbeddedResource Include="NeptuneEvo.FractionProgress.json" LogicalName="NeptuneEvo.FractionProgress.json" />
+    <EmbeddedResource Include="NeptuneEvo.Halloween.json" LogicalName="NeptuneEvo.Halloween.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenDelivery.json" LogicalName="NeptuneEvo.HalloweenDelivery.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenCity.json" LogicalName="NeptuneEvo.HalloweenCity.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenPhoto.json" LogicalName="NeptuneEvo.HalloweenPhoto.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenMonument.json" LogicalName="NeptuneEvo.HalloweenMonument.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenGraffiti.json" LogicalName="NeptuneEvo.HalloweenGraffiti.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenEscape.json" LogicalName="NeptuneEvo.HalloweenEscape.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenRifts.json" LogicalName="NeptuneEvo.HalloweenRifts.json" />
+    <EmbeddedResource Include="NeptuneEvo.HalloweenArena.json" LogicalName="NeptuneEvo.HalloweenArena.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="linq2db">
+      <HintPath>../dependencies/linq2db.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../dependencies/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MySqlConnector">
+      <HintPath>../dependencies/MySqlConnector.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Konscious.Security.Cryptography.Argon2">
+      <HintPath>../dependencies/Konscious.Security.Cryptography.Argon2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MaxMind.GeoIP2">
+      <HintPath>../dependencies/MaxMind.GeoIP2.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MySql.Data">
+      <HintPath>../dependencies/MySql.Data.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MySqlBackup">
+      <HintPath>../dependencies/MySqlBackup.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Google.Protobuf">
+      <HintPath>../dependencies/Google.Protobuf.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MaxMind.Db">
+      <HintPath>../dependencies/MaxMind.Db.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Otp.NET">
+      <HintPath>../dependencies/Otp.NET.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="VehicleTuningGuard">
+      <HintPath>../dependencies/VehicleTuningGuard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <ProjectReference Include="../Bootstrapper/Bootstrapper.csproj" />
+    <ProjectReference Include="../NeptuneEvoSDK/NeptuneEvoSDK.csproj" />
+    <ProjectReference Include="../Localization/Localization.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <NoWarn>$(NoWarn);CS0436;CS8632</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces">
+      <HintPath>../dependencies/Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,873 @@
+{
+  "version": 3,
+  "distance": {
+    "min": 30,
+    "max": 90,
+    "falloffSpan": 120
+  },
+  "boneMultipliers": {
+    "leg": 1,
+    "torso": 1,
+    "arm": 1
+  },
+  "boneGroups": {
+    "leg": [
+      0,
+      11816,
+      58271,
+      63931,
+      14201,
+      2108,
+      65245
+    ],
+    "torso": [
+      57717,
+      64157,
+      60734
+    ],
+    "head": [
+      24806,
+      34414,
+      4115,
+      31086,
+      12844,
+      39317
+    ],
+    "arm": [
+      46078,
+      50201,
+      24589,
+      51826,
+      36864,
+      52301,
+      20781,
+      35502
+    ]
+  },
+  "weapons": {
+    "weapon_tecpistol": { "damage": 13, "range": 129, "shotCount": 1, "headCf": 1.5, "category": "smg", "time": 0.118 },
+    "weapon_battlerifle": { "damage": 19, "range": 129, "shotCount": 1, "headCf": 1.5, "category": "assaultRifle", "time": 0.158 },
+    "weapon_stunrod": { "damage": 0, "range": 5, "shotCount": 1, "headCf": 1, "category": "melee", "isMelee": true, "isStungun": true },
+    "weapon_grenade": { "damage": 0, "range": 90, "shotCount": 1, "headCf": 1, "category": "extra", "isProjectile": true },
+    "weapon_molotov": { "damage": 0, "range": 90, "shotCount": 1, "headCf": 1, "category": "extra", "isProjectile": true },
+    "weapon_bzgas": { "damage": 0, "range": 90, "shotCount": 1, "headCf": 1, "category": "extra", "isProjectile": true },
+    "weapon_smokegrenade": { "damage": 0, "range": 90, "shotCount": 1, "headCf": 1, "category": "extra", "isProjectile": true },
+    "weapon_dagger": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_bat": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_bottle": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_crowbar": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_unarmed": {
+      "damage": 10,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_flashlight": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_golfclub": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_hammer": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_hatchet": {
+      "damage": 33,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_knuckle": {
+      "damage": 27,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_knife": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_machete": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_switchblade": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_nightstick": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_wrench": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_battleaxe": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_poolcue": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_stone_hatchet": {
+      "damage": 70,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "melee",
+      "isMelee": true
+    },
+    "weapon_pistol": {
+      "damage": 20,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37,
+      "swayMult": 1
+    },
+    "weapon_pistol_mk2": {
+      "damage": 25,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_combatpistol": {
+      "damage": 20,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_appistol": {
+      "damage": 11,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.1
+    },
+    "weapon_stungun": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "isStungun": true
+    },
+    "weapon_flaregun": {
+      "damage": 5,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "isProjectile": true
+    },
+    "weapon_pistol50": {
+      "damage": 25,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.52
+    },
+    "weapon_snspistol": {
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_snspistol_mk2": {
+      "damage": 20,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_heavypistol": {
+      "damage": 22,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.42
+    },
+    "weapon_vintagepistol": {
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.4
+    },
+    "weapon_revolver": {
+      "damage": 55,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 1.833
+    },
+    "weapon_revolver_mk2": {
+      "damage": 65,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 1.334
+    },
+    "weapon_doubleaction": {
+      "damage": 44,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.467
+    },
+    "weapon_marksmanpistol": {
+      "damage": 77,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 2.5
+    },
+    "weapon_ceramicpistol": {
+      "damage": 20,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_navyrevolver": {
+      "damage": 55,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 1.334
+    },
+    "weapon_supernaturalrevolver": {
+      "hash": 1969216953,
+      "damage": 55,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 1.3339999914169312
+    },
+    "weapon_gadgetpistol": {
+      "damage": 65,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 1.25
+    },
+    "weapon_raypistol": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_glockp80": {
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol",
+      "time": 0.37
+    },
+    "weapon_glock": {
+      "hash": 651271362,
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "pistol"
+    },
+    "weapon_pumpshotgun": {
+      "damage": 64,
+      "range": 30,
+      "shotCount": 8,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.8,
+      "swayMult": 0.92
+    },
+    "weapon_pumpshotgun_mk2": {
+      "damage": 80,
+      "range": 40,
+      "shotCount": 8,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.8
+    },
+    "weapon_sawnoffshotgun": {
+      "damage": 88,
+      "range": 30,
+      "shotCount": 8,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 1
+    },
+    "weapon_assaultshotgun": {
+      "damage": 48,
+      "range": 30,
+      "shotCount": 6,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.3,
+      "swayMult": 0.88
+    },
+    "weapon_bullpupshotgun": {
+      "damage": 40,
+      "range": 30,
+      "shotCount": 8,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 1,
+      "swayMult": 0.78
+    },
+    "weapon_dbshotgun": {
+      "damage": 56,
+      "range": 20,
+      "shotCount": 8,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.1
+    },
+    "weapon_heavyshotgun": {
+      "damage": 40,
+      "range": 75,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.3
+    },
+    "weapon_autoshotgun": {
+      "damage": 30,
+      "range": 30,
+      "shotCount": 6,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.367
+    },
+    "weapon_musket": {
+      "damage": 101,
+      "range": 141,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 1.567,
+      "swayMult": 0.7
+    },
+    "weapon_microsmg": {
+      "damage": 11,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.1
+    },
+    "weapon_smg": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.118
+    },
+    "weapon_smg_mk2": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.118
+    },
+    "weapon_combatpdw": {
+      "damage": 12,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.135
+    },
+    "weapon_raycarbine": {
+      "damage": 20,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_machinepistol": {
+      "damage": 10,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.118
+    },
+    "weapon_minismg": {
+      "damage": 10,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.092
+    },
+    "weapon_assaultsmg": {
+      "damage": 12,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.13
+    },
+    "weapon_assaultrifle": {
+      "damage": 14,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.158
+    },
+    "weapon_assaultrifle_mk2": {
+      "damage": 19,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.158
+    },
+    "weapon_carbinerifle": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.135
+    },
+    "weapon_carbinerifle_mk2": {
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.135
+    },
+    "weapon_advancedrifle": {
+      "damage": 14,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.12
+    },
+    "weapon_specialcarbine": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.135
+    },
+    "weapon_specialcarbine_mk2": {
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.135
+    },
+    "weapon_bullpuprifle": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.12
+    },
+    "weapon_bullpuprifle_mk2": {
+      "damage": 13,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.12
+    },
+    "weapon_compactrifle": {
+      "damage": 16,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.158
+    },
+    "weapon_militaryrifle": {
+      "damage": 14,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.13
+    },
+    "weapon_mg": {
+      "damage": 19,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "time": 0.137
+    },
+    "weapon_combatmg": {
+      "damage": 17,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "time": 0.108
+    },
+    "weapon_combatmg_mk2": {
+      "damage": 17,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "time": 0.108
+    },
+    "weapon_gusenberg": {
+      "damage": 14,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "smg",
+      "time": 0.108
+    },
+    "weapon_sniperrifle": {
+      "damage": 55,
+      "range": 300,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "isSniper": true,
+      "time": 1.567
+    },
+    "weapon_heavysniper": {
+      "damage": 100,
+      "range": 300,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "isSniper": true,
+      "time": 1.2,
+      "swayMult": 0.64
+    },
+    "weapon_heavysniper_mk2": {
+      "damage": 150,
+      "range": 300,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "isSniper": true,
+      "time": 1.2,
+      "swayMult": 0.6
+    },
+    "weapon_marksmanrifle": {
+      "damage": 32,
+      "range": 141,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "time": 0.3,
+      "swayMult": 0.82
+    },
+    "weapon_marksmanrifle_mk2": {
+      "damage": 34,
+      "range": 141,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "time": 0.3
+    },
+    "weapon_rpg": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_grenadelauncher": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_grenadelauncher_smoke": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isProjectile": true
+    },
+    "weapon_minigun": {
+      "damage": 3,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "time": 0.02
+    },
+    "weapon_firework": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_railgun": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_hominglauncher": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_compactlauncher": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_rayminigun": {
+      "damage": 5,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "time": 0.02
+    },
+    "weapon_fireextinguisher": {
+      "damage": 0,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra"
+    },
+    "weapon_snowball": {
+      "damage": 0,
+      "range": 25,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isProjectile": true
+    },
+    "weapon_ball": {
+      "damage": 1,
+      "range": 25,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isProjectile": true
+    },
+    "a_c_chop": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_husky": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_poodle": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_pug": {
+      "damage": 10,
+      "range": 5,
+      "shotCount": 1,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_rottweiler": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_shepherd": {
+      "damage": 20,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "a_c_westy": {
+      "damage": 10,
+      "range": 5,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "extra",
+      "isMelee": true,
+      "isPet": true
+    },
+    "weapon_tacticalrifle": {
+      "damage": 14,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.135
+    },
+    "weapon_combatrifle": {
+      "hash": -621661739,
+      "damage": 15,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.4666666666667,
+      "category": "assaultRifle"
+    },
+    "weapon_heavyrifle": {
+      "damage": 16,
+      "range": 129,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "assaultRifle",
+      "time": 0.158
+    },
+    "weapon_precisionrifle": {
+      "damage": 90,
+      "range": 141,
+      "shotCount": 1,
+      "headCf": 1.5,
+      "category": "sniperRifle",
+      "time": 1.567
+    },
+    "weapon_combatshotgun": {
+      "damage": 48,
+      "range": 35,
+      "shotCount": 6,
+      "headCf": 1.5,
+      "category": "shotgun",
+      "time": 0.25
+    }
+  }
+}

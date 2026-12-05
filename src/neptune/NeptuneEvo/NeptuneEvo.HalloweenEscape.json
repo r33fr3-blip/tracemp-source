@@ -1,0 +1,234 @@
+{
+  "failCooldown": 3,
+  "completeCooldown": 10,
+  "completeTime": 15,
+  "fadeTime": 1000,
+  "hints": [
+    {
+      "title": "fun.seasonEvents.halloween.escape.hints.1.title",
+      "desc": "fun.seasonEvents.halloween.escape.hints.1.text",
+      "timeout": 25000
+    }
+  ],
+  "weapon": "weapon_advancedrifle",
+  "weather": "EXTRASUNNY",
+  "IPLs": [
+    "bridge_halloween",
+    "gr_heist_yacht2"
+  ],
+  "maxPeds": 19,
+  "pedModels": [
+    "U_M_Y_Zombie_01",
+    "vampireone",
+    "vampiretwo"
+  ],
+  "pedWeapon": "weapon_pistol_mk2",
+  "pedHealth": 160,
+  "playerDamageModifier": 1.5,
+  "pedAccuracy": 20,
+  "pedCombat": 20,
+  "pedCombatMovement": 0,
+  "pedCombatRange": 1,
+  "pedSpawnPosition": [
+    {
+      "position": {
+        "x": -1368.0659,
+        "y": 6736.167,
+        "z": 2.5729
+      },
+      "heading": 161.5748
+    },
+    {
+      "position": {
+        "x": -1385.8286,
+        "y": 6736.5889,
+        "z": 2.5729
+      },
+      "heading": 133.2283
+    },
+    {
+      "position": {
+        "x": -1391.1296,
+        "y": 6748.0352,
+        "z": 2.5729
+      },
+      "heading": 51.0236
+    },
+    {
+      "position": {
+        "x": -1404.9231,
+        "y": 6741.4946,
+        "z": 3.0447
+      },
+      "heading": 85.0394
+    },
+    {
+      "position": {
+        "x": -1411.1472,
+        "y": 6751.7012,
+        "z": 3.0447
+      },
+      "heading": 68.0315
+    },
+    {
+      "position": {
+        "x": -1380.567,
+        "y": 6739.6221,
+        "z": 5.8755
+      },
+      "heading": -113.3858
+    },
+    {
+      "position": {
+        "x": -1368.2241,
+        "y": 6735.6001,
+        "z": 5.5721
+      },
+      "heading": 68.0315
+    },
+    {
+      "position": {
+        "x": -1418.8879,
+        "y": 6758.7163,
+        "z": 5.8755
+      },
+      "heading": -93.5433
+    },
+    {
+      "position": {
+        "x": -1420.3385,
+        "y": 6745.7012,
+        "z": 5.8755
+      },
+      "heading": -99.2126
+    },
+    {
+      "position": {
+        "x": -1433.1165,
+        "y": 6760.998,
+        "z": 5.8755
+      },
+      "heading": 178.5827
+    },
+    {
+      "position": {
+        "x": -1445.7362,
+        "y": 6762.3032,
+        "z": 5.8755
+      },
+      "heading": -11.3386
+    },
+    {
+      "position": {
+        "x": -1462.5626,
+        "y": 6766.1934,
+        "z": 7.8301
+      },
+      "heading": -104.8819
+    },
+    {
+      "position": {
+        "x": -1472.0835,
+        "y": 6769.6748,
+        "z": 9.5656
+      },
+      "heading": -110.5512
+    },
+    {
+      "position": {
+        "x": -1446.8176,
+        "y": 6761.1563,
+        "z": 8.959
+      },
+      "heading": 59.5276
+    },
+    {
+      "position": {
+        "x": -1433.5253,
+        "y": 6757.1079,
+        "z": 8.959
+      },
+      "heading": -110.5512
+    },
+    {
+      "position": {
+        "x": -1397.3143,
+        "y": 6744.9624,
+        "z": 8.959
+      },
+      "heading": 70.8661
+    },
+    {
+      "position": {
+        "x": -1388.7032,
+        "y": 6742.2988,
+        "z": 11.9751
+      },
+      "heading": -119.0551
+    },
+    {
+      "position": {
+        "x": -1411.9121,
+        "y": 6751.1211,
+        "z": 11.9077
+      },
+      "heading": 87.378
+    },
+    {
+      "position": {
+        "x": -1429.4637,
+        "y": 6755.6309,
+        "z": 12.7671
+      },
+      "heading": 65.1969
+    }
+  ],
+  "teleportToStart": {
+    "position": {
+      "x": -1587.5736,
+      "y": 5267.2549,
+      "z": -0.0557
+    },
+    "heading": -71.0038,
+    "fade": 2000
+  },
+  "safeBlipVisibilityRadius": 150,
+  "safeObject": {
+    "model": "sf_prop_v_43_safe_s_gd_01a",
+    "pos": {
+      "x": -1465.8462,
+      "y": 6767.354,
+      "z": 6.9648
+    },
+    "rot": {
+      "x": 0,
+      "y": 0,
+      "z": -104.8819
+    }
+  },
+  "safeColshape": {
+    "position": {
+      "x": -1464.1978,
+      "y": 6766.813,
+      "z": 6.8975
+    },
+    "radius": 1.5
+  },
+  "shipBlip": {
+    "id": 1,
+    "position": {
+      "x": -1378.866,
+      "y": 6739.1606,
+      "z": 8.2007
+    }
+  },
+  "teleportToEnd": {
+    "position": {
+      "x": -1580.2549,
+      "y": 5119.5562,
+      "z": 22.5231
+    },
+    "heading": -90.7087,
+    "fade": 2000
+  }
+}

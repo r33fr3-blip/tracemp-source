@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+*.before-*
+crash.log
+mp.json
+client/
+platform/
+server/
+server-legacy/
+*.exe

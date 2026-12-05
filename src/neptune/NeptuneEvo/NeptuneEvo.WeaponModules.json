@@ -1,0 +1,4002 @@
+{
+  "source": "majestic/cef/main.js",
+  "moduleId": 73450,
+  "sourceCharOffset": 39507414,
+  "componentMetadataSource": "majestic/game_resources/common/data/ai/weaponcomponents.meta",
+  "items": {
+    "760": {
+      "id": 760,
+      "title": "items[760].title",
+      "model": "w_ar_carbinerifle_mag2",
+      "description": "items[760].description",
+      "boxItemId": 766,
+      "materials": 10,
+      "weight": 700,
+      "width": 1,
+      "height": 1,
+      "limit": 5000,
+      "modificationSlot": 1,
+      "titleRussian": "Увеличенный магазин",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия. Увеличивает количество пуль в обойме."
+    },
+    "761": {
+      "id": 761,
+      "title": "items[761].title",
+      "model": "w_at_ar_afgrip",
+      "description": "items[761].description",
+      "boxItemId": 767,
+      "materials": 10,
+      "weight": 500,
+      "width": 1,
+      "height": 1,
+      "limit": 6000,
+      "modificationSlot": 3,
+      "titleRussian": "Рукоятка",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия. Увеличивает точность при стрельбе."
+    },
+    "762": {
+      "id": 762,
+      "title": "items[762].title",
+      "model": "w_at_sights_1",
+      "description": "items[762].description",
+      "boxItemId": 768,
+      "materials": 4,
+      "weight": 300,
+      "width": 1,
+      "height": 1,
+      "limit": 6500,
+      "modificationSlot": 2,
+      "titleRussian": "Голографический прицел",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия Mk2. Прицеливание с помощью голограммы в виде прицельной марки для наводки оружия на цель от первого лица."
+    },
+    "763": {
+      "id": 763,
+      "title": "items[763].title",
+      "model": "w_at_scope_macro",
+      "description": "items[763].description",
+      "boxItemId": 769,
+      "materials": 4,
+      "weight": 300,
+      "width": 1,
+      "height": 1,
+      "limit": 6500,
+      "modificationSlot": 2,
+      "titleRussian": "Оптический прицел",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия. Оптический прибор, предназначенный для наводки оружия на цель от первого лица."
+    },
+    "764": {
+      "id": 764,
+      "title": "items[764].title",
+      "model": "w_at_ar_supp",
+      "description": "items[764].description",
+      "boxItemId": 770,
+      "materials": 6,
+      "weight": 200,
+      "width": 1,
+      "height": 1,
+      "limit": 3000,
+      "modificationSlot": 5,
+      "titleRussian": "Глушитель",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия. Дульное механическое устройство, убирающее звук выстрела."
+    },
+    "765": {
+      "id": 765,
+      "title": "items[765].title",
+      "model": "w_at_ar_flsh",
+      "description": "items[765].description",
+      "boxItemId": 771,
+      "materials": 2,
+      "weight": 200,
+      "width": 1,
+      "height": 1,
+      "limit": 7000,
+      "modificationSlot": 4,
+      "titleRussian": "Фонарик",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия. Источник света используемый совместно с огнестрельным оружием для подсветки цели в ночное время суток."
+    },
+    "1004": {
+      "id": 1004,
+      "title": "items[1004].title",
+      "model": "w_ar_carbineriflemk2_mag_ap",
+      "description": "items[1004].description",
+      "weight": 700,
+      "width": 1,
+      "height": 1,
+      "limit": 5000,
+      "modificationSlot": 1,
+      "effects": {
+        "armorPiercingPercent": 20,
+        "tyresPiercingPercent": 5,
+        "buff": "ArmorPiercing"
+      },
+      "titleRussian": "Магазин бронебойных патрон",
+      "descriptionRussian": "Универсальный модуль подходящий к любому виду оружия, кроме снайперских винтовок."
+    }
+  },
+  "weapons": {
+    "weapon_pistol_mk2": {
+      "weaponHash": 3219281620,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_PISTOL_MK2_CLIP_02",
+          "componentHash": 1591132456,
+          "clipSize": 16,
+          "effects": {
+            "metadataClipSize": 16
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_PISTOL_MK2_CLIP_01",
+          "componentHash": 2499030370,
+          "clipSize": 12,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 762,
+          "name": "Mounted Scope",
+          "hash": "COMPONENT_AT_PI_RAIL",
+          "componentHash": 2396306288,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP_02",
+          "componentHash": 1709866683,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 12,
+      "caliber": 37
+    },
+    "weapon_pistolxm3": {
+      "weaponHash": 465894841,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_PISTOLXM3_CLIP_01",
+          "componentHash": 375646046,
+          "clipSize": 24,
+          "itemId": 207,
+          "type": 2
+        }
+      ],
+      "defaultClipSize": 12
+    },
+    "weapon_appistol": {
+      "weaponHash": 584646201,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_APPISTOL_CLIP_02",
+          "componentHash": 614078421,
+          "clipSize": 22,
+          "effects": {
+            "metadataClipSize": 36
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP",
+          "componentHash": 3271853210,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 18,
+      "caliber": 37
+    },
+    "weapon_pistol50": {
+      "weaponHash": 2578377531,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_PISTOL50_CLIP_02",
+          "componentHash": 3654528146,
+          "clipSize": 12,
+          "effects": {
+            "metadataClipSize": 12
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_PISTOL50_CLIP_01",
+          "componentHash": 580369945,
+          "clipSize": 9,
+          "effects": {
+            "metadataClipSize": 9,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP_02",
+          "componentHash": 1709866683,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 9,
+      "caliber": 37
+    },
+    "weapon_snspistol": {
+      "weaponHash": 3218215474,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_SNSPISTOL_CLIP_02",
+          "componentHash": 2063610803,
+          "clipSize": 8,
+          "effects": {
+            "metadataClipSize": 8
+          },
+          "itemId": 207,
+          "type": 2
+        }
+      ],
+      "defaultClipSize": 6
+    },
+    "weapon_snspistol_mk2": {
+      "weaponHash": 2285322324,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_SNSPISTOL_MK2_CLIP_02",
+          "componentHash": 3465283442,
+          "clipSize": 8,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_SNSPISTOL_MK2_CLIP_01",
+          "componentHash": 21392614,
+          "clipSize": 6,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH_03",
+          "componentHash": 1246324211,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Mounted Scope",
+          "hash": "COMPONENT_AT_PI_RAIL_02",
+          "componentHash": 1205768792,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP_02",
+          "componentHash": 1709866683,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 6,
+      "caliber": 37
+    },
+    "weapon_heavypistol": {
+      "weaponHash": 3523564046,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_HEAVYPISTOL_CLIP_02",
+          "componentHash": 1694090795,
+          "clipSize": 22,
+          "effects": {
+            "metadataClipSize": 22
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_HEAVYPISTOL_CLIP_01",
+          "componentHash": 222992026,
+          "clipSize": 18,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP",
+          "componentHash": 3271853210,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 18,
+      "caliber": 37
+    },
+    "weapon_vintagepistol": {
+      "weaponHash": 137902532,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_VINTAGEPISTOL_CLIP_02",
+          "componentHash": 867832552,
+          "clipSize": 9,
+          "effects": {
+            "metadataClipSize": 9
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_VINTAGEPISTOL_CLIP_01",
+          "componentHash": 1168357051,
+          "clipSize": 7,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP",
+          "componentHash": 3271853210,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 7,
+      "caliber": 37
+    },
+    "weapon_revolver": {
+      "weaponHash": 3249783761,
+      "attachments": [
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        }
+      ],
+      "caliber": 282,
+      "defaultClipSize": 6
+    },
+    "weapon_revolver_mk2": {
+      "weaponHash": 3415619887,
+      "attachments": [
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        }
+      ],
+      "caliber": 282,
+      "defaultClipSize": 6
+    },
+    "weapon_pumpshotgun": {
+      "weaponHash": 487013001,
+      "attachments": [
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_SR_SUPP",
+          "componentHash": 3859329886,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "caliber": 38,
+      "defaultClipSize": 8
+    },
+    "weapon_pumpshotgun_mk2": {
+      "weaponHash": 1432025498,
+      "attachments": [
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_PUMPSHOTGUN_MK2_CLIP_01",
+          "componentHash": 3449028929,
+          "clipSize": 8,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 762,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Medium Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL_MK2",
+          "componentHash": 1060929921,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_SR_SUPP_03",
+          "componentHash": 2890063729,
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "caliber": 38,
+      "defaultClipSize": 8
+    },
+    "weapon_assaultshotgun": {
+      "weaponHash": 3800352039,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_ASSAULTSHOTGUN_CLIP_02",
+          "componentHash": 2260565874,
+          "clipSize": 10,
+          "effects": {
+            "metadataClipSize": 10
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_ASSAULTSHOTGUN_CLIP_01",
+          "componentHash": 2498239431,
+          "clipSize": 8,
+          "effects": {
+            "metadataClipSize": 8,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 8,
+      "caliber": 38
+    },
+    "weapon_heavyshotgun": {
+      "weaponHash": 984333226,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_HEAVYSHOTGUN_CLIP_02",
+          "componentHash": 2535257853,
+          "clipSize": 8,
+          "effects": {
+            "metadataClipSize": 8
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_HEAVYSHOTGUN_CLIP_01",
+          "componentHash": 844049759,
+          "clipSize": 6,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 6,
+      "caliber": 253
+    },
+    "weapon_combatshotgun": {
+      "weaponHash": 94989220,
+      "attachments": [
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "caliber": 38,
+      "defaultClipSize": 6
+    },
+    "weapon_microsmg": {
+      "weaponHash": 324215364,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MICROSMG_CLIP_02",
+          "componentHash": 283556395,
+          "clipSize": 20,
+          "effects": {
+            "metadataClipSize": 20
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_MICROSMG_CLIP_01",
+          "componentHash": 3410538224,
+          "clipSize": 16,
+          "effects": {
+            "metadataClipSize": 16,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_PI_FLSH",
+          "componentHash": 899381934,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO",
+          "componentHash": 2637152041,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 16,
+      "caliber": 254
+    },
+    "weapon_smg": {
+      "weaponHash": 736523883,
+      "attachments": [
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_SMG_CLIP_01",
+          "componentHash": 643254679,
+          "clipSize": 30,
+          "effects": {
+            "metadataClipSize": 30,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 254
+    },
+    "weapon_smg_mk2": {
+      "weaponHash": 2024373456,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_SMG_MK2_CLIP_02",
+          "componentHash": 3112393518,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_SMG_MK2_CLIP_01",
+          "componentHash": 1277460590,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS_SMG",
+          "componentHash": 2681951826,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_02_SMG_MK2",
+          "componentHash": 3842157419,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP",
+          "componentHash": 3271853210,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 254
+    },
+    "weapon_combatpdw": {
+      "weaponHash": 171789620,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_COMBATPDW_CLIP_02",
+          "componentHash": 860508675,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_COMBATPDW_CLIP_01",
+          "componentHash": 1125642654,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL",
+          "componentHash": 2855028148,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 254
+    },
+    "weapon_machinepistol": {
+      "weaponHash": 3675956304,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MACHINEPISTOL_CLIP_02",
+          "componentHash": 3106695545,
+          "clipSize": 15,
+          "effects": {
+            "metadataClipSize": 15
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_MACHINEPISTOL_CLIP_01",
+          "componentHash": 1198425599,
+          "clipSize": 12,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_PI_SUPP",
+          "componentHash": 3271853210,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 12,
+      "caliber": 37
+    },
+    "weapon_minismg": {
+      "weaponHash": 3173288789,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MINISMG_CLIP_02",
+          "componentHash": 2474561719,
+          "clipSize": 25,
+          "effects": {
+            "metadataClipSize": 25
+          },
+          "itemId": 207,
+          "type": 2
+        }
+      ],
+      "defaultClipSize": 20,
+      "caliber": 37
+    },
+    "weapon_assaultsmg": {
+      "weaponHash": 4024951519,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_ASSAULTSMG_CLIP_02",
+          "componentHash": 3141985303,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_ASSAULTSMG_CLIP_01",
+          "componentHash": 2366834608,
+          "clipSize": 30,
+          "effects": {
+            "metadataClipSize": 30,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO",
+          "componentHash": 2637152041,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 254
+    },
+    "weapon_battlerifle": {
+      "weaponHash": 1924557585,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_BATTLERIFLE_CLIP_02",
+          "componentHash": 494808810,
+          "clipSize": 30,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_BATTLERIFLE_CLIP_01",
+          "componentHash": 4002533646,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_assaultrifle": {
+      "weaponHash": 3220176749,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_ASSAULTRIFLE_CLIP_02",
+          "componentHash": 2971750299,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_ASSAULTRIFLE_CLIP_01",
+          "componentHash": 3193891350,
+          "clipSize": 30,
+          "effects": {
+            "metadataClipSize": 30,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO",
+          "componentHash": 2637152041,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_assaultrifle_mk2": {
+      "weaponHash": 961495388,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_02",
+          "componentHash": 3509242479,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_ASSAULTRIFLE_MK2_CLIP_01",
+          "componentHash": 2249208895,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_carbinerifle": {
+      "weaponHash": 2210333304,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_CARBINERIFLE_CLIP_02",
+          "componentHash": 2433783441,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_CARBINERIFLE_CLIP_01",
+          "componentHash": 2680042476,
+          "clipSize": 30,
+          "effects": {
+            "metadataClipSize": 30,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MEDIUM",
+          "componentHash": 2698550338,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_advancedrifle": {
+      "weaponHash": 2937143193,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_ADVANCEDRIFLE_CLIP_02",
+          "componentHash": 2395064697,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_ADVANCEDRIFLE_CLIP_01",
+          "componentHash": 4203716879,
+          "clipSize": 30,
+          "effects": {
+            "metadataClipSize": 30,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL",
+          "componentHash": 2855028148,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_specialcarbine": {
+      "weaponHash": 3231910285,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_SPECIALCARBINE_CLIP_02",
+          "componentHash": 2089537806,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_SPECIALCARBINE_CLIP_01",
+          "componentHash": 3334989185,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MEDIUM",
+          "componentHash": 2698550338,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_specialcarbine_mk2": {
+      "weaponHash": 2526821735,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_SPECIALCARBINE_MK2_CLIP_02",
+          "componentHash": 3726614828,
+          "clipSize": 38,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_SPECIALCARBINE_MK2_CLIP_01",
+          "componentHash": 382112385,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_bullpuprifle": {
+      "weaponHash": 2132975508,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_BULLPUPRIFLE_CLIP_02",
+          "componentHash": 3009973007,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_BULLPUPRIFLE_CLIP_01",
+          "componentHash": 3315675008,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL",
+          "componentHash": 2855028148,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_bullpuprifle_mk2": {
+      "weaponHash": 2228681469,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_02",
+          "componentHash": 4021290536,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_BULLPUPRIFLE_MK2_CLIP_01",
+          "componentHash": 25766362,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_02_MK2",
+          "componentHash": 3350057221,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_compactrifle": {
+      "weaponHash": 1649403952,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_COMPACTRIFLE_CLIP_02",
+          "componentHash": 1509923832,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_COMPACTRIFLE_CLIP_01",
+          "componentHash": 1363085923,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_militaryrifle": {
+      "weaponHash": 2636060646,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MILITARYRIFLE_CLIP_02",
+          "componentHash": 1749732930,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_MILITARYRIFLE_CLIP_01",
+          "componentHash": 759617595,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 762,
+          "name": "Iron Sights",
+          "hash": "COMPONENT_MILITARYRIFLE_SIGHT_01",
+          "componentHash": 1803744149,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL",
+          "componentHash": 2855028148,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_carbinerifle_mk2": {
+      "weaponHash": 4208062921,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_CARBINERIFLE_MK2_CLIP_02",
+          "componentHash": 1574296533,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_CARBINERIFLE_MK2_CLIP_01",
+          "componentHash": 1283078430,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO_MK2",
+          "componentHash": 77277509,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    },
+    "weapon_mg": {
+      "weaponHash": 2634544996,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MG_CLIP_02",
+          "componentHash": 2182449991,
+          "clipSize": 68,
+          "effects": {
+            "metadataClipSize": 68
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_MG_CLIP_01",
+          "componentHash": 4097109892,
+          "clipSize": 54,
+          "effects": {
+            "metadataClipSize": 54,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL_02",
+          "componentHash": 1006677997,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        }
+      ],
+      "defaultClipSize": 100,
+      "caliber": 39
+    },
+    "weapon_combatmg": {
+      "weaponHash": 2144741730,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_COMBATMG_CLIP_02",
+          "componentHash": 3603274966,
+          "clipSize": 125,
+          "effects": {
+            "metadataClipSize": 125
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_COMBATMG_CLIP_01",
+          "componentHash": 3791631178,
+          "clipSize": 100,
+          "effects": {
+            "metadataClipSize": 100,
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MEDIUM",
+          "componentHash": 2698550338,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 100,
+      "caliber": 172
+    },
+    "weapon_combatmg_mk2": {
+      "weaponHash": 3686625920,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_COMBATMG_MK2_CLIP_02",
+          "componentHash": 400507625,
+          "clipSize": 125,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_COMBATMG_MK2_CLIP_01",
+          "componentHash": 1227564412,
+          "clipSize": 100,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Medium Scope",
+          "hash": "COMPONENT_AT_SCOPE_SMALL_MK2",
+          "componentHash": 1060929921,
+          "itemId": 209,
+          "type": 4
+        }
+      ],
+      "defaultClipSize": 100,
+      "caliber": 172
+    },
+    "weapon_gusenberg": {
+      "weaponHash": 1627465347,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_GUSENBERG_CLIP_02",
+          "componentHash": 3939025520,
+          "clipSize": 38,
+          "effects": {
+            "metadataClipSize": 38
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_GUSENBERG_CLIP_01",
+          "componentHash": 484812453,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        }
+      ],
+      "defaultClipSize": 50,
+      "caliber": 254
+    },
+    "weapon_heavysniper_mk2": {
+      "weaponHash": 177293209,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_HEAVYSNIPER_MK2_CLIP_02",
+          "componentHash": 752418717,
+          "clipSize": 8,
+          "effects": {
+            "metadataClipSize": 8
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_SR_SUPP_03",
+          "componentHash": 2890063729,
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 6,
+      "caliber": 171
+    },
+    "weapon_marksmanrifle": {
+      "weaponHash": 3342088282,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MARKSMANRIFLE_CLIP_02",
+          "componentHash": 3439143621,
+          "clipSize": 16,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armor Piercing Rounds",
+          "hash": "COMPONENT_MARKSMANRIFLE_CLIP_01",
+          "componentHash": 3627761985,
+          "clipSize": 8,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_LARGE_FIXED_ZOOM",
+          "componentHash": 471997210,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 8,
+      "caliber": 39
+    },
+    "weapon_marksmanrifle_mk2": {
+      "weaponHash": 1785463520,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_MARKSMANRIFLE_MK2_CLIP_02",
+          "componentHash": 3872379306,
+          "clipSize": 16,
+          "effects": {
+            "metadataClipSize": 16
+          },
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 762,
+          "name": "Holographic Sight",
+          "hash": "COMPONENT_AT_SIGHTS",
+          "componentHash": 1108334355,
+          "itemId": 680,
+          "type": 4
+        },
+        {
+          "id": 763,
+          "name": "Zoom Scope",
+          "hash": "COMPONENT_AT_SCOPE_LARGE_FIXED_ZOOM_MK2",
+          "componentHash": 1528590652,
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP_02",
+          "componentHash": 2640679034,
+          "itemId": 213,
+          "type": 8
+        }
+      ],
+      "defaultClipSize": 8,
+      "caliber": 39
+    },
+    "weapon_heavyrifle": {
+      "weaponHash": 3347935668,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_HEAVYRIFLE_CLIP_02",
+          "componentHash": 1824470811,
+          "clipSize": 38,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armor Piercing Rounds",
+          "hash": "COMPONENT_HEAVYRIFLE_CLIP_01",
+          "componentHash": 1525977990,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 763,
+          "name": "Scope",
+          "hash": "COMPONENT_AT_SCOPE_MEDIUM",
+          "componentHash": 2698550338,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH",
+          "componentHash": 2076495324,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP",
+          "componentHash": 2205435306,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 39
+    },
+    "weapon_tecpistol": {
+      "weaponHash": 350597077,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_TECPISTOL_CLIP_02",
+          "componentHash": 310778254,
+          "clipSize": 42,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armor Piercing Rounds",
+          "hash": "COMPONENT_TECPISTOL_CLIP_01",
+          "componentHash": 943088878,
+          "clipSize": 33,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 763,
+          "name": "Small Scope",
+          "hash": "COMPONENT_AT_SCOPE_MACRO",
+          "componentHash": 2637152041,
+          "effects": {
+            "recoilShakeAmplitude": 0.28,
+            "extraZoomFactorForAccurateMode": 1.2
+          },
+          "itemId": 209,
+          "type": 4
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 33,
+      "caliber": 254
+    },
+    "weapon_tacticalrifle": {
+      "weaponHash": 3520460075,
+      "attachments": [
+        {
+          "id": 760,
+          "name": "Extended Clip",
+          "hash": "COMPONENT_TACTICALRIFLE_CLIP_02",
+          "componentHash": 2241090895,
+          "clipSize": 42,
+          "itemId": 207,
+          "type": 2
+        },
+        {
+          "id": 1004,
+          "name": "Armour Piercing Clip",
+          "hash": "COMPONENT_TACTICALRIFLE_CLIP_01",
+          "componentHash": 927578299,
+          "clipSize": 30,
+          "effects": {
+            "armorPiercingPercent": 20,
+            "tyresPiercingPercent": 5
+          },
+          "itemId": 689,
+          "type": 10
+        },
+        {
+          "id": 765,
+          "name": "Flashlight",
+          "hash": "COMPONENT_AT_AR_FLSH_REH",
+          "componentHash": 2645680163,
+          "itemId": 212,
+          "type": 7
+        },
+        {
+          "id": 761,
+          "name": "Grip",
+          "hash": "COMPONENT_AT_AR_AFGRIP",
+          "componentHash": 202788691,
+          "effects": {
+            "accuracyModifier": 1.1
+          },
+          "itemId": 213,
+          "type": 8
+        },
+        {
+          "id": 764,
+          "name": "Suppressor",
+          "hash": "COMPONENT_AT_AR_SUPP_02",
+          "componentHash": 2805810788,
+          "effects": {
+            "damageModifier": 1
+          },
+          "itemId": 208,
+          "type": 3
+        }
+      ],
+      "defaultClipSize": 30,
+      "caliber": 172
+    }
+  },
+  "caliberByWeapon": {
+    "weapon_assaultrifle": 39,
+    "weapon_pistol50": 37,
+    "weapon_snspistol_mk2": 37,
+    "weapon_sawnoffshotgun": 38,
+    "weapon_advancedrifle": 172,
+    "weapon_pistol_mk2": 37,
+    "weapon_pumpshotgun": 38,
+    "weapon_appistol": 37,
+    "weapon_pumpshotgun_mk2": 38,
+    "weapon_assaultshotgun": 38,
+    "weapon_dbshotgun": 38,
+    "weapon_heavyshotgun": 253,
+    "weapon_heavypistol": 37,
+    "weapon_vintagepistol": 37,
+    "weapon_marksmanpistol": 282,
+    "weapon_revolver": 282,
+    "weapon_revolver_mk2": 282,
+    "weapon_doubleaction": 282,
+    "weapon_smg": 254,
+    "weapon_smg_mk2": 254,
+    "weapon_combatpdw": 254,
+    "weapon_machinepistol": 37,
+    "weapon_minismg": 37,
+    "weapon_assaultrifle_mk2": 39,
+    "weapon_specialcarbine_mk2": 39,
+    "weapon_specialcarbine": 39,
+    "weapon_carbinerifle_mk2": 172,
+    "weapon_carbinerifle": 172,
+    "weapon_bullpuprifle": 172,
+    "weapon_bullpuprifle_mk2": 172,
+    "weapon_compactrifle": 39,
+    "weapon_heavysniper": 171,
+    "weapon_gusenberg": 254,
+    "weapon_heavysniper_mk2": 171,
+    "weapon_sniperrifle": 171,
+    "weapon_autoshotgun": 38,
+    "weapon_mg": 39,
+    "weapon_combatmg": 172,
+    "weapon_combatmg_mk2": 172,
+    "weapon_marksmanrifle_mk2": 39,
+    "weapon_assaultsmg": 254,
+    "weapon_navyrevolver": 282,
+    "weapon_gadgetpistol": 282,
+    "weapon_combatshotgun": 38,
+    "weapon_militaryrifle": 172,
+    "weapon_microsmg": 254,
+    "weapon_glockp80": 254,
+    "weapon_heavyrifle": 39,
+    "weapon_minigun": 39,
+    "weapon_tacticalrifle": 172,
+    "weapon_precisionrifle": 171,
+    "weapon_tecpistol": 254,
+    "weapon_musket": 253,
+    "weapon_battlerifle": 172,
+    "weapon_marksmanrifle": 39,
+    "weapon_supernaturalrevolver": 282,
+    "weapon_snowlauncher": 282,
+    "weapon_mjhunt_airpist": 37,
+    "weapon_mjhunt_fieldrf": 38,
+    "weapon_mjhunt_wdshotg": 38,
+    "weapon_mjhunt_semicrb": 172,
+    "weapon_mjhunt_scoutrf": 172,
+    "weapon_mjhunt_longrfl": 39,
+    "weapon_mjhunt_guiderf": 39,
+    "weapon_mjhunt_dblrifl": 253,
+    "weapon_mjhunt_hushrfl": 282,
+    "weapon_aks74u": 172,
+    "weapon_bizon": 37,
+    "weapon_vityaz": 37,
+    "weapon_makarov": 37,
+    "weapon_tokarev": 37,
+    "weapon_kedr": 37,
+    "weapon_sv98": 171,
+    "weapon_ash12": 39,
+    "weapon_grach": 37,
+    "weapon_pkm": 39,
+    "weapon_asval": 39,
+    "weapon_pp2000": 254,
+    "weapon_svd": 39,
+    "weapon_abakan": 172
+  },
+  "ammunitionItems": {
+    "37": {
+      "title": "9x19mm",
+      "description": "Коробка с патронами 9мм."
+    },
+    "38": {
+      "title": "12ga Buckshots",
+      "description": "Коробка с дробью. 12 калибр."
+    },
+    "39": {
+      "title": "7.62x39mm",
+      "description": "Коробка с патронами 7.62мм."
+    },
+    "171": {
+      "title": ".50 BMG",
+      "description": "Коробка с патронами .50 BMG. Специально для тяжелых винтовок."
+    },
+    "172": {
+      "title": "5.56x45mm",
+      "description": "Коробка с патронами 5.56x45mm."
+    },
+    "253": {
+      "title": "12ga Rifled",
+      "description": "Коробка с дробью. 12 калибр Rifled Slugs. Снаряды похожие на пулю, при выстреле сохраняет кинетическую энергию."
+    },
+    "254": {
+      "title": ".45ACP",
+      "description": "Коробка с патронами .45 ACP."
+    },
+    "282": {
+      "title": ".357 Magnum",
+      "description": "Американский револьверный патрон большой мощности, созданный компанией Smith & Wesson в 1934 году."
+    }
+  },
+  "weaponDamage": {
+    "weapon_unarmed": {
+      "damage": 10,
+      "shotCount": 1
+    },
+    "weapon_dagger": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_bat": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_bottle": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_crowbar": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_flashlight": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_golfclub": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_hammer": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_hatchet": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_knuckle": {
+      "damage": 27,
+      "shotCount": 1
+    },
+    "weapon_stunrod": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_knife": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_machete": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_switchblade": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_nightstick": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_wrench": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_battleaxe": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_poolcue": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_candycane": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_stone_hatchet": {
+      "damage": 70,
+      "shotCount": 1
+    },
+    "weapon_toolkit": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_majhatchet": {
+      "damage": 33,
+      "shotCount": 1
+    },
+    "weapon_majswitchblade": {
+      "damage": 20,
+      "shotCount": 1
+    },
+    "weapon_pistol": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 0.3700000047683716,
+      "swayMult": 1
+    },
+    "weapon_pistol_mk2": {
+      "damage": 25,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_pistolxm3": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_combatpistol": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_appistol": {
+      "damage": 11,
+      "shotCount": 1,
+      "time": 0.10000000149011612
+    },
+    "weapon_stungun_mp": {
+      "damage": 0,
+      "shotCount": 1,
+      "time": 12
+    },
+    "weapon_pistol50": {
+      "damage": 25,
+      "shotCount": 1,
+      "time": 0.5199999809265137
+    },
+    "weapon_snspistol": {
+      "damage": 15,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_snspistol_mk2": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_heavypistol": {
+      "damage": 22,
+      "shotCount": 1,
+      "time": 0.41999998688697815
+    },
+    "weapon_vintagepistol": {
+      "damage": 15,
+      "shotCount": 1,
+      "time": 0.4000000059604645
+    },
+    "weapon_revolver": {
+      "damage": 55,
+      "shotCount": 1,
+      "time": 1.8329999446868896
+    },
+    "weapon_revolver_mk2": {
+      "damage": 65,
+      "shotCount": 1,
+      "time": 1.3339999914169312
+    },
+    "weapon_doubleaction": {
+      "damage": 44,
+      "shotCount": 1,
+      "time": 0.4666669964790344
+    },
+    "weapon_marksmanpistol": {
+      "damage": 77,
+      "shotCount": 1,
+      "time": 2.5
+    },
+    "weapon_ceramicpistol": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_navyrevolver": {
+      "damage": 55,
+      "shotCount": 1,
+      "time": 1.3339999914169312
+    },
+    "weapon_supernaturalrevolver": {
+      "damage": 55,
+      "shotCount": 1,
+      "time": 1.3339999914169312
+    },
+    "weapon_gadgetpistol": {
+      "damage": 65,
+      "shotCount": 1,
+      "time": 1.25
+    },
+    "weapon_glockp80": {
+      "damage": 15,
+      "shotCount": 1,
+      "time": 0.3700000047683716
+    },
+    "weapon_pumpshotgun": {
+      "damage": 64,
+      "shotCount": 8,
+      "time": 0.800000011920929,
+      "swayMult": 0.92
+    },
+    "weapon_pumpshotgun_mk2": {
+      "damage": 80,
+      "shotCount": 8,
+      "time": 0.800000011920929
+    },
+    "weapon_sawnoffshotgun": {
+      "damage": 88,
+      "shotCount": 8,
+      "time": 1
+    },
+    "weapon_assaultshotgun": {
+      "damage": 48,
+      "shotCount": 6,
+      "time": 0.30000001192092896,
+      "swayMult": 0.88
+    },
+    "weapon_bullpupshotgun": {
+      "damage": 40,
+      "shotCount": 8,
+      "time": 1,
+      "swayMult": 0.78
+    },
+    "weapon_dbshotgun": {
+      "damage": 56,
+      "shotCount": 8,
+      "time": 0.10000000149011612
+    },
+    "weapon_heavyshotgun": {
+      "damage": 40,
+      "shotCount": 1,
+      "time": 0.30000001192092896
+    },
+    "weapon_autoshotgun": {
+      "damage": 30,
+      "shotCount": 6,
+      "time": 0.367000013589859
+    },
+    "weapon_musket": {
+      "damage": 101,
+      "shotCount": 1,
+      "time": 1.5670000314712524,
+      "swayMult": 0.7
+    },
+    "weapon_combatshotgun": {
+      "damage": 48,
+      "shotCount": 6,
+      "time": 0.25
+    },
+    "weapon_microsmg": {
+      "damage": 11,
+      "shotCount": 1,
+      "time": 0.10000000149011612
+    },
+    "weapon_smg": {
+      "damage": 1,
+      "shotCount": 1,
+      "time": 0.11800000071525574
+    },
+    "weapon_smg_mk2": {
+      "damage": 13,
+      "shotCount": 1,
+      "time": 0.11800000071525574
+    },
+    "weapon_combatpdw": {
+      "damage": 12,
+      "shotCount": 1,
+      "time": 0.13500000536441803
+    },
+    "weapon_machinepistol": {
+      "damage": 10,
+      "shotCount": 1,
+      "time": 0.11800000071525574
+    },
+    "weapon_minismg": {
+      "damage": 10,
+      "shotCount": 1,
+      "time": 0.09200000017881393
+    },
+    "weapon_assaultsmg": {
+      "damage": 12,
+      "shotCount": 1,
+      "time": 0.12999999523162842
+    },
+    "weapon_tecpistol": {
+      "damage": 11,
+      "shotCount": 1,
+      "time": 0.11500000149011612
+    },
+    "weapon_assaultrifle": {
+      "damage": 14,
+      "shotCount": 1,
+      "time": 0.15800000727176666
+    },
+    "weapon_assaultrifle_mk2": {
+      "damage": 19,
+      "shotCount": 1,
+      "time": 0.15800000727176666
+    },
+    "weapon_carbinerifle": {
+      "damage": 13,
+      "shotCount": 1,
+      "time": 0.13500000536441803
+    },
+    "weapon_carbinerifle_mk2": {
+      "damage": 15,
+      "shotCount": 1,
+      "time": 0.13500000536441803
+    },
+    "weapon_advancedrifle": {
+      "damage": 14,
+      "shotCount": 1,
+      "time": 0.11999999731779099
+    },
+    "weapon_specialcarbine": {
+      "damage": 13,
+      "shotCount": 1,
+      "time": 0.13500000536441803
+    },
+    "weapon_specialcarbine_mk2": {
+      "damage": 15,
+      "shotCount": 1,
+      "time": 0.13500000536441803
+    },
+    "weapon_bullpuprifle": {
+      "damage": 13,
+      "shotCount": 1,
+      "time": 0.11999999731779099
+    },
+    "weapon_bullpuprifle_mk2": {
+      "damage": 13,
+      "shotCount": 1,
+      "time": 0.11999999731779099
+    },
+    "weapon_compactrifle": {
+      "damage": 16,
+      "shotCount": 1,
+      "time": 0.15800000727176666
+    },
+    "weapon_militaryrifle": {
+      "damage": 14,
+      "shotCount": 1,
+      "time": 0.12999999523162842
+    },
+    "weapon_heavyrifle": {
+      "damage": 16,
+      "shotCount": 1,
+      "time": 0.158
+    },
+    "weapon_tacticalrifle": {
+      "damage": 14,
+      "shotCount": 1,
+      "time": 0.135
+    },
+    "weapon_battlerifle": {
+      "damage": 16,
+      "shotCount": 1,
+      "time": 0.135
+    },
+    "weapon_mg": {
+      "damage": 19,
+      "shotCount": 1,
+      "time": 0.13699999451637268
+    },
+    "weapon_combatmg": {
+      "damage": 17,
+      "shotCount": 1,
+      "time": 0.1080000028014183
+    },
+    "weapon_combatmg_mk2": {
+      "damage": 17,
+      "shotCount": 1,
+      "time": 0.1080000028014183
+    },
+    "weapon_gusenberg": {
+      "damage": 14,
+      "shotCount": 1,
+      "time": 0.1080000028014183
+    },
+    "weapon_sniperrifle": {
+      "damage": 55,
+      "shotCount": 1,
+      "time": 1.5670000314712524
+    },
+    "weapon_heavysniper": {
+      "damage": 100,
+      "shotCount": 1,
+      "time": 1.2000000476837158,
+      "swayMult": 0.64
+    },
+    "weapon_heavysniper_mk2": {
+      "damage": 150,
+      "shotCount": 1,
+      "time": 1.2000000476837158,
+      "swayMult": 0.6
+    },
+    "weapon_marksmanrifle": {
+      "damage": 32,
+      "shotCount": 1,
+      "time": 0.30000001192092896,
+      "swayMult": 0.82
+    },
+    "weapon_marksmanrifle_mk2": {
+      "damage": 34,
+      "shotCount": 1,
+      "time": 0.30000001192092896
+    },
+    "weapon_precisionrifle": {
+      "damage": 90,
+      "shotCount": 1,
+      "time": 1.567
+    },
+    "weapon_rpg": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_grenadelauncher": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_grenadelauncher_smoke": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_minigun": {
+      "damage": 3,
+      "shotCount": 1,
+      "time": 0.019999999552965164
+    },
+    "weapon_firework": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_railgun": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_hominglauncher": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_compactlauncher": {
+      "damage": 0,
+      "shotCount": 1
+    },
+    "weapon_rayminigun": {
+      "damage": 5,
+      "shotCount": 1,
+      "time": 0.019999999552965164
+    },
+    "weapon_emplauncher": {
+      "damage": 0,
+      "shotCount": 1,
+      "time": 1.22
+    },
+    "weapon_railgunxm3": {
+      "damage": 20,
+      "shotCount": 1,
+      "time": 2
+    },
+    "weapon_fireextinguisher": {
+      "damage": 0,
+      "shotCount": 1
+    }
+  },
+  "craftRecipes": {
+    "source": "majestic/cef/main.js",
+    "sourceModuleId": 10722,
+    "sourceCharStart": 11509854,
+    "sourceCharEnd": 11519637,
+    "materialsFieldSource": "Maj item definition materials/materialType",
+    "governmentFactionIds": [
+      1,
+      3,
+      4,
+      5,
+      7
+    ],
+    "governmentFactions": [
+      {
+        "id": 1,
+        "tag": "LSPD"
+      },
+      {
+        "id": 3,
+        "tag": "SHPD",
+        "wikiTag": "LSCSD"
+      },
+      {
+        "id": 4,
+        "tag": "SANG"
+      },
+      {
+        "id": 5,
+        "tag": "GOV"
+      },
+      {
+        "id": 7,
+        "tag": "FIB"
+      }
+    ],
+    "governmentLocation": "fractions.supplyMaterials.titles.RailwayStation",
+    "governmentMaterialType": "green",
+    "recipes": [
+      {
+        "itemId": 37,
+        "materials": 1,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/37",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 38,
+        "materials": 1,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/38",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 253,
+        "materials": 4,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/253",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 254,
+        "materials": 5,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/254",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 39,
+        "materials": 8,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/39",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 172,
+        "materials": 6,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/172",
+        "familyUpgradeGreen": true
+      },
+      {
+        "itemId": 765,
+        "materials": 2,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/765"
+      },
+      {
+        "itemId": 763,
+        "materials": 4,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/763"
+      },
+      {
+        "itemId": 762,
+        "materials": 4,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/762"
+      },
+      {
+        "itemId": 764,
+        "materials": 6,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/764"
+      },
+      {
+        "itemId": 761,
+        "materials": 10,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/761"
+      },
+      {
+        "itemId": 760,
+        "materials": 10,
+        "outputCount": 1,
+        "factionIds": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ],
+        "materialType": "green",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/760"
+      }
+    ],
+    "familyUpgradeGreen": [
+      37,
+      38,
+      39,
+      172,
+      253,
+      254
+    ],
+    "nonCraftItems": {
+      "282": {
+        "reason": "Has materials=2 but absent from craftGos/craftCrime/craftFamily/familyUpgradeGreen; wiki item has no crafting section",
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/282"
+      },
+      "1004": {
+        "reason": "No materials field, absent from craftGos/craftCrime/craftFamily/familyUpgradeGreen",
+        "confirmedSources": [
+          {
+            "id": "lspd_stars_15",
+            "requiredStars": 15,
+            "outputCount": 1
+          },
+          {
+            "id": "army_stars_8",
+            "requiredStars": 8,
+            "outputCount": 1
+          }
+        ],
+        "wikiUrl": "https://wiki.majestic-rp.ru/ru/items/ammunition/1004"
+      }
+    }
+  },
+  "legacyComponents": {
+    "100416529": {
+      "Count": 4,
+      "Components": {
+        "1077065191": {
+          "Name": "WCT_VAR_WOOD",
+          "Desc": "WCD_VAR_WOOD",
+          "Price": 30000,
+          "Type": 1
+        },
+        "2805810788": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP2",
+          "Price": 9000,
+          "Type": 3
+        },
+        "3159677559": {
+          "Name": "WCT_SCOPE_MAX",
+          "Desc": "WCD_SCOPE_MAX",
+          "Price": 17000,
+          "Type": 4
+        },
+        "3527687644": {
+          "Name": "WCT_SCOPE_LRG",
+          "Desc": "WCD_SCOPE_LRG",
+          "Price": 13000,
+          "Type": 4
+        }
+      }
+    },
+    "171789620": {
+      "Count": 3,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 900,
+          "Type": 8
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 1200,
+          "Type": 7
+        },
+        "2855028148": {
+          "Name": "WCT_SCOPE_SML",
+          "Desc": "WCD_SCOPE_SML",
+          "Price": 1500,
+          "Type": 4
+        }
+      }
+    },
+    "324215364": {
+      "Count": 4,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 800,
+          "Type": 7
+        },
+        "1215999497": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 900,
+          "Type": 1
+        },
+        "2637152041": {
+          "Name": "WCT_SCOPE_MAC",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1100,
+          "Type": 4
+        },
+        "2805810788": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP2",
+          "Price": 1000,
+          "Type": 3
+        }
+      }
+    },
+    "453432689": {
+      "Count": 3,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 400,
+          "Type": 7
+        },
+        "1709866683": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 600,
+          "Type": 3
+        },
+        "3610841222": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 500,
+          "Type": 1
+        }
+      }
+    },
+    "487013001": {
+      "Count": 3,
+      "Components": {
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 500,
+          "Type": 7
+        },
+        "2732039643": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 600,
+          "Type": 1
+        },
+        "3859329886": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_SR_SUPP",
+          "Price": 700,
+          "Type": 3
+        }
+      }
+    },
+    "584646201": {
+      "Count": 3,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 900,
+          "Type": 7
+        },
+        "2608252716": {
+          "Name": "WCT_VAR_METAL",
+          "Desc": "WCD_VAR_METAL",
+          "Price": 1000,
+          "Type": 1
+        },
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 1100,
+          "Type": 3
+        }
+      }
+    },
+    "736523883": {
+      "Count": 5,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 900,
+          "Type": 8
+        },
+        "663170192": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 900,
+          "Type": 1
+        },
+        "1019656791": {
+          "Name": "WCT_SCOPE_MAC",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1100,
+          "Type": 4
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 1200,
+          "Type": 7
+        },
+        "2637152041": {
+          "Name": "WCT_SCOPE_MAC",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1100,
+          "Type": 4
+        },
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 1400,
+          "Type": 3
+        }
+      }
+    },
+    "1432025498": {
+      "Count": 5,
+      "Components": {
+        "8741501": {
+          "Name": "WCT_CAMO_5",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "77277509": {
+          "Name": "WCT_SCOPE_MAC2",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1200,
+          "Type": 4
+        },
+        "387223451": {
+          "Name": "WCT_CAMO_2",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "617753366": {
+          "Name": "WCT_CAMO_3",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1060929921": {
+          "Name": "WCT_SCOPE_SML2",
+          "Desc": "WCD_SCOPE_SML",
+          "Price": 1200,
+          "Type": 4
+        },
+        "1108334355": {
+          "Name": "WCT_HOLO",
+          "Desc": "WCD_HOLO",
+          "Price": 1200,
+          "Type": 4
+        },
+        "1178671645": {
+          "Name": "WCT_CAMO_IND",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1602080333": {
+          "Name": "WCT_MUZZ8",
+          "Desc": "WCD_MUZZ_SR",
+          "Price": 1800,
+          "Type": 5
+        },
+        "1739501925": {
+          "Name": "WCT_CAMO_10",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 600,
+          "Type": 7
+        },
+        "2890063729": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_SR_SUPP",
+          "Price": 800,
+          "Type": 3
+        },
+        "3639579478": {
+          "Name": "WCT_CAMO_8",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "3693681093": {
+          "Name": "WCT_CAMO_6",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "3783533691": {
+          "Name": "WCT_CAMO_7",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "3820854852": {
+          "Name": "WCT_CAMO_1",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "4012490698": {
+          "Name": "WCT_CAMO_9",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "4072589040": {
+          "Name": "WCT_CAMO_4",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        }
+      }
+    },
+    "1593441988": {
+      "Count": 3,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 400,
+          "Type": 7
+        },
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 600,
+          "Type": 3
+        },
+        "3328527730": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 500,
+          "Type": 1
+        }
+      }
+    },
+    "2017895192": {
+      "Count": 1,
+      "Components": {
+        "2242268665": {
+          "Name": "WCT_VAR_METAL",
+          "Desc": "WCD_VAR_METAL",
+          "Price": 600,
+          "Type": 1
+        }
+      }
+    },
+    "2024373456": {
+      "Count": 6,
+      "Components": {
+        "48731514": {
+          "Name": "WCT_MUZZ5",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "572063080": {
+          "Name": "WCT_CAMO_9",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "616006309": {
+          "Name": "WCT_CAMO_7",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "880736428": {
+          "Name": "WCT_MUZZ6",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "899228776": {
+          "Name": "WCT_CAMO_6",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "940943685": {
+          "Name": "WCT_CAMO_2",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "966612367": {
+          "Name": "WCT_CAMO_IND",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1038927834": {
+          "Name": "WCT_SCOPE_SML2",
+          "Desc": "WCD_SCOPE_SML",
+          "Price": 1500,
+          "Type": 4
+        },
+        "1170588613": {
+          "Name": "WCT_CAMO_10",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1224100642": {
+          "Name": "WCT_CAMO_5",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1263226800": {
+          "Name": "WCT_CAMO_3",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "1303784126": {
+          "Name": "WCT_MUZZ7",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 1200,
+          "Type": 7
+        },
+        "2681951826": {
+          "Name": "WCT_HOLO",
+          "Desc": "WCD_HOLO",
+          "Price": 1500,
+          "Type": 4
+        },
+        "2733014785": {
+          "Name": "WCT_CAMO_8",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "2774849419": {
+          "Name": "WCT_BARR2",
+          "Desc": "WCD_BARR2",
+          "Price": 2100,
+          "Type": 6
+        },
+        "3113485012": {
+          "Name": "WCT_MUZZ1",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 1000,
+          "Type": 3
+        },
+        "3298267239": {
+          "Name": "WCT_CAMO_1",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "3362234491": {
+          "Name": "WCT_MUZZ2",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "3641720545": {
+          "Name": "WCT_BARR",
+          "Desc": "WCD_BARR",
+          "Price": 2100,
+          "Type": 6
+        },
+        "3725708239": {
+          "Name": "WCT_MUZZ3",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        },
+        "3842157419": {
+          "Name": "WCT_SCOPE_MAC2",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1500,
+          "Type": 4
+        },
+        "3966931456": {
+          "Name": "WCT_CAMO_4",
+          "Desc": "WCD_INVALID",
+          "Price": 1100,
+          "Type": 9
+        },
+        "3968886988": {
+          "Name": "WCT_MUZZ4",
+          "Desc": "WCD_MUZZ",
+          "Price": 1800,
+          "Type": 5
+        }
+      }
+    },
+    "2132975508": {
+      "Count": 5,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 900,
+          "Type": 8
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 1200,
+          "Type": 7
+        },
+        "2205435306": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP",
+          "Price": 700,
+          "Type": 3
+        },
+        "2824322168": {
+          "Name": "WCT_VAR_METAL",
+          "Desc": "WCD_VAR_BPR",
+          "Price": 1600,
+          "Type": 1
+        },
+        "2855028148": {
+          "Name": "WCT_SCOPE_SML",
+          "Desc": "WCD_SCOPE_SML",
+          "Price": 900,
+          "Type": 4
+        }
+      }
+    },
+    "2210333304": {
+      "Count": 5,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 1300,
+          "Type": 8
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 900,
+          "Type": 7
+        },
+        "2205435306": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP",
+          "Price": 1100,
+          "Type": 3
+        },
+        "2698550338": {
+          "Name": "WCT_SCOPE_LRG",
+          "Desc": "WCD_SCOPE_LRG",
+          "Price": 1400,
+          "Type": 4
+        },
+        "3634075224": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 2000,
+          "Type": 1
+        }
+      }
+    },
+    "2578377531": {
+      "Count": 3,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 400,
+          "Type": 7
+        },
+        "2008591151": {
+          "Name": "WCT_VAR_SIL",
+          "Desc": "WCD_VAR_SIL",
+          "Price": 500,
+          "Type": 1
+        },
+        "2805810788": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP2",
+          "Price": 600,
+          "Type": 3
+        }
+      }
+    },
+    "2640438543": {
+      "Count": 3,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 400,
+          "Type": 8
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 600,
+          "Type": 7
+        },
+        "2805810788": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP2",
+          "Price": 800,
+          "Type": 3
+        }
+      }
+    },
+    "2937143193": {
+      "Count": 4,
+      "Components": {
+        "930927479": {
+          "Name": "WCT_VAR_METAL",
+          "Desc": "WCD_VAR_METAL",
+          "Price": 2000,
+          "Type": 1
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 900,
+          "Type": 7
+        },
+        "2205435306": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP",
+          "Price": 1100,
+          "Type": 3
+        },
+        "2855028148": {
+          "Name": "WCT_SCOPE_SML",
+          "Desc": "WCD_SCOPE_SML",
+          "Price": 1400,
+          "Type": 4
+        }
+      }
+    },
+    "3220176749": {
+      "Count": 5,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 1200,
+          "Type": 8
+        },
+        "1319990579": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_GOLD",
+          "Price": 2000,
+          "Type": 1
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 900,
+          "Type": 7
+        },
+        "2637152041": {
+          "Name": "WCT_SCOPE_MAC",
+          "Desc": "WCD_SCOPE_MAC",
+          "Price": 1400,
+          "Type": 4
+        },
+        "2805810788": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP2",
+          "Price": 1100,
+          "Type": 3
+        }
+      }
+    },
+    "3249783761": {
+      "Count": 1,
+      "Components": {
+        "384708672": {
+          "Name": "WCT_REV_VARB",
+          "Desc": "WCD_REV_VARB",
+          "Price": 1300,
+          "Type": 1
+        },
+        "2492708877": {
+          "Name": "WCT_REV_VARG",
+          "Desc": "WCD_REV_VARG",
+          "Price": 1000,
+          "Type": 1
+        }
+      }
+    },
+    "3342088282": {
+      "Count": 6,
+      "Components": {
+        "202788691": {
+          "Name": "WCT_GRIP",
+          "Desc": "WCD_GRIP",
+          "Price": 9000,
+          "Type": 8
+        },
+        "371102273": {
+          "Name": "WCT_VAR_GOLD",
+          "Desc": "WCD_VAR_MKRF",
+          "Price": 35000,
+          "Type": 1
+        },
+        "471997210": {
+          "Name": "WCT_SCOPE_LRG",
+          "Desc": "WCD_SCOPE_LRF",
+          "Price": 16000,
+          "Type": 4
+        },
+        "2076495324": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 11000,
+          "Type": 7
+        },
+        "2205435306": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_AR_SUPP",
+          "Price": 14000,
+          "Type": 3
+        }
+      }
+    },
+    "3523564046": {
+      "Count": 3,
+      "Components": {
+        "899381934": {
+          "Name": "WCT_FLASH",
+          "Desc": "WCD_FLASH",
+          "Price": 900,
+          "Type": 7
+        },
+        "2053798779": {
+          "Name": "WCT_VAR_WOOD",
+          "Desc": "WCD_VAR_HPST",
+          "Price": 1000,
+          "Type": 1
+        },
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 1100,
+          "Type": 3
+        }
+      }
+    },
+    "3675956304": {
+      "Count": 1,
+      "Components": {
+        "3271853210": {
+          "Name": "WCT_SUPP",
+          "Desc": "WCD_PI_SUPP",
+          "Price": 900,
+          "Type": 3
+        }
+      }
+    }
+  },
+    "weaponTitlesRussian": {
+      "weapon_assaultrifle": "Штурмовая винтовка",
+      "weapon_pumpshotgun": "Помповый дробовик",
+      "weapon_assaultshotgun": "Штурмовой дробовик",
+      "weapon_dbshotgun": "Двуствольный дробовик",
+      "weapon_heavypistol": "Тяжелый пистолет",
+      "weapon_vintagepistol": "Винтажный пистолет",
+      "weapon_smg_mk2": "ПП Mk2",
+      "weapon_combatpdw": "Боевой ПОС",
+      "weapon_machinepistol": "Малый ПП",
+      "weapon_specialcarbine": "Специальный карабин",
+      "weapon_carbinerifle": "Карабинная винтовка",
+      "weapon_bullpuprifle": "Винтовка Буллпап"
+    }
+}

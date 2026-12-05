@@ -1,0 +1,314 @@
+{
+  "failCooldown": 3,
+  "completeCooldown": 6,
+  "crystalReward": 100,
+  "usePhoto": "fun.seasonEvents.halloween.photoLocation.usePhoto",
+  "noSpaceInInventory": "fun.seasonEvents.halloween.photoLocation.noSpaceInInventory",
+  "hint": {
+    "title": "fun.seasonEvents.halloween.photoLocation.hints.1.title",
+    "desc": "fun.seasonEvents.halloween.photoLocation.hints.1.text",
+    "timeout": 25000
+  },
+  "locations": [
+    {
+      "findZoneBlip": {
+        "radius": 900
+      },
+      "locationPosition": {
+        "x": 87.2835,
+        "y": 676.1011,
+        "z": 198.5194
+      },
+      "locationProp": "halloween2024_photo_1",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": -2261.2615,
+        "y": 407.011,
+        "z": 174.5927
+      },
+      "locationProp": "halloween2024_photo_2",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": -2170.022,
+        "y": -461.789,
+        "z": 2.1685
+      },
+      "locationProp": "halloween2024_photo_3",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -2796.6067,
+        "y": 1289.1692,
+        "z": 73.359
+      },
+      "locationProp": "halloween2024_photo_4",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -2674.3779,
+        "y": 2525.2351,
+        "z": 1.7135
+      },
+      "locationProp": "halloween2024_photo_5",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -1690.6945,
+        "y": 2281.3845,
+        "z": 68.085
+      },
+      "locationProp": "halloween2024_photo_6",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -932.189,
+        "y": 2579.3274,
+        "z": 67.074
+      },
+      "locationProp": "halloween2024_photo_7",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -413.644,
+        "y": 3021.7451,
+        "z": 25.4718
+      },
+      "locationProp": "halloween2024_photo_8",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": 798.4484,
+        "y": 4155.8374,
+        "z": 33.9136
+      },
+      "locationProp": "halloween2024_photo_9",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": 2561.2483,
+        "y": 4746.0791,
+        "z": 29.9539
+      },
+      "locationProp": "halloween2024_photo_10",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": 1860.3033,
+        "y": 6265.5825,
+        "z": 52.6
+      },
+      "locationProp": "halloween2024_photo_11",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -648.9626,
+        "y": 6126.7515,
+        "z": 6.3136
+      },
+      "locationProp": "halloween2024_photo_12",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -161.8549,
+        "y": 6570.2373,
+        "z": 7.5773
+      },
+      "locationProp": "halloween2024_photo_13",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 1000
+      },
+      "locationPosition": {
+        "x": 2887.2131,
+        "y": 819.9824,
+        "z": 0.8879
+      },
+      "locationProp": "halloween2024_photo_14",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": 1452.3429,
+        "y": 4498.6943,
+        "z": 50.3085
+      },
+      "locationProp": "halloween2024_photo_15",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 600
+      },
+      "locationPosition": {
+        "x": -196.7604,
+        "y": 3872.6375,
+        "z": 31.6219
+      },
+      "locationProp": "halloween2024_photo_16",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 900
+      },
+      "locationPosition": {
+        "x": -223.7275,
+        "y": 2640.9099,
+        "z": 49.7861
+      },
+      "locationProp": "halloween2024_photo_17",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": -1574.9802,
+        "y": 2108.5188,
+        "z": 65.844
+      },
+      "locationProp": "halloween2024_photo_18",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": -2969.644,
+        "y": 1874.5187,
+        "z": 19.4396
+      },
+      "locationProp": "halloween2024_photo_19",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 700
+      },
+      "locationPosition": {
+        "x": -343.0945,
+        "y": -1669.4374,
+        "z": 5.4037
+      },
+      "locationProp": "halloween2024_photo_20",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 700
+      },
+      "locationPosition": {
+        "x": 1289.3539,
+        "y": -2559.1912,
+        "z": 44.0403
+      },
+      "locationProp": "halloween2024_photo_21",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 700
+      },
+      "locationPosition": {
+        "x": 1477.5428,
+        "y": -998.4923,
+        "z": 50.359
+      },
+      "locationProp": "halloween2024_photo_22",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 1000
+      },
+      "locationPosition": {
+        "x": 1342.7473,
+        "y": -752.2813,
+        "z": 66.8887
+      },
+      "locationProp": "halloween2024_photo_23",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 800
+      },
+      "locationPosition": {
+        "x": 2577.0066,
+        "y": 2543.4856,
+        "z": 34.3685
+      },
+      "locationProp": "halloween2024_photo_24",
+      "itemId": 984
+    },
+    {
+      "findZoneBlip": {
+        "radius": 1000
+      },
+      "locationPosition": {
+        "x": 2404.4834,
+        "y": 3099.8506,
+        "z": 48.1516
+      },
+      "locationProp": "halloween2024_photo_25",
+      "itemId": 984
+    }
+  ]
+}
